@@ -9,8 +9,7 @@ public class RemoveSpacesFromaString {
             String name=sc.nextLine();
             for(int i=0;i<name.length();i++){
                 if(name.charAt(i)!=' '){
-                    System.out.print(name.charAt(i));
-                }
+                    System.out.print(name.charAt(i));}
             }
             sc.close();
         }
