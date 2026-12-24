@@ -14,5 +14,5 @@ public class alternatedTriangle {
             }
             System.out.println();
         }
-    }
-}
+    }}
+
