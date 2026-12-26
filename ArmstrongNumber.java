@@ -21,5 +21,5 @@ Scanner sc = new Scanner(System.in);
      else{
          System.out.println("not armstrom number");
      }
-    }
-}
+    }}
+
