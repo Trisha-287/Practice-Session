@@ -22,5 +22,5 @@ for(int i=0;i<name.length();i++){
             }
         }
         System.out.println("number of words is:"+count);
-    }
-}
+
+}}
