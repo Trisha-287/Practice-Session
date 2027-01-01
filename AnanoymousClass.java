@@ -15,8 +15,8 @@ public class AnanoymousClass {
         c.add();
         c.display();
 
-    }
-}
+    }}
+
     class class1{
         public void show(){
             System.out.println("show method");
